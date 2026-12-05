@@ -1,0 +1,25 @@
+Class distribution: Counter({'unacc': 1210, 'acc': 384, 'good': 69, 'vgood': 65})
+
+ ordered_rules accuracy 0.9207175925925926
+Rows actual, columns predicted: ['unacc', 'acc', 'good', 'vgood']
+[1130, 80, 0, 0]
+[0, 366, 17, 1]
+[0, 15, 51, 3]
+[0, 13, 8, 44]
+unacc precision 1.0 recall 0.9339 F1 0.9658
+acc precision 0.7722 recall 0.9531 F1 0.8531
+good precision 0.6711 recall 0.7391 F1 0.7034
+vgood precision 0.9167 recall 0.6769 F1 0.7788
+Macro F1 0.8252920391919476
+
+ weighted_rules accuracy 0.7853009259259259
+Rows actual, columns predicted: ['unacc', 'acc', 'good', 'vgood']
+[1019, 184, 7, 0]
+[0, 233, 136, 15]
+[0, 4, 54, 11]
+[0, 0, 14, 51]
+unacc precision 1.0 recall 0.8421 F1 0.9143
+acc precision 0.5534 recall 0.6068 F1 0.5789
+good precision 0.2559 recall 0.7826 F1 0.3857
+vgood precision 0.6623 recall 0.7846 F1 0.7183
+Macro F1 0.649304370707048
